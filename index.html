@@ -6,17 +6,16 @@
     <meta name="naver-site-verification" content="a8053587d637a8401c7ebeb20567bebef0f3bd77" />
 
     <!-- 검색엔진 최적화(SEO) 및 소셜 공유 메타 태그 추가 -->
-    <title>(주)장안스틸 - Steel Solution Leader</title>
-    <meta name="description" content="고품질 철강, GI, EGI, GL, GIX/GLX 도금강판 및 전문 철강 솔루션을 제공하는 장안스틸 공식 웹사이트입니다. 메이저 4사 직거래 네트워크와 100% 국산 정품 보증." />
-    <meta name="keywords" content="장안스틸, 철강, 도금강판, GI, EGI, GL, GIX, 철강재 견적, 부산철강" />
-    <meta name="author" content="(주)장안스틸" />
+    <title>SK Steel - Steel Solution Leader</title>
+    <meta name="description" content="고품질 철강, GI, EGI, GL, GIX/GLX 도금강판 및 전문 철강 솔루션을 제공하는 SK Steel 공식 웹사이트입니다. 메이저 4사 직거래 네트워크와 100% 국산 정품 보증." />
+    <meta name="keywords" content="SK Steel, 철강, 도금강판, GI, EGI, GL, GIX, 철강재 견적, 부산철강" />
+    <meta name="author" content="SK Steel" />
 
     <!-- Open Graph (네이버, 카카오톡, 페이스북 공유 미리보기 설정) -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="(주)장안스틸 - Steel Solution Leader" />
-    <meta property="og:description" content="신뢰할 수 있는 철강 전문 파트너, 장안스틸에서 다양한 고품질 강판 제품과 합리적인 견적을 만나보세요." />
-    <meta property="og:url" content="https://jangansteel.com" />
-    <meta property="og:site_name" content="장안스틸" />
+    <meta property="og:title" content="SK Steel - Steel Solution Leader" />
+    <meta property="og:description" content="신뢰할 수 있는 철강 전문 파트너, SK Steel에서 다양한 고품질 강판 제품과 합리적인 견적을 만나보세요." />
+    <meta property="og:site_name" content="SK Steel" />
 
     <!-- AOS 스크롤 애니메이션 라이브러리 -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -593,77 +592,6 @@
             color: var(--accent);
         }
 
-        /* 카탈로그 섹션 스타일 */
-        .catalog-box {
-            max-width: 1000px;
-            margin: 0 auto;
-            background: var(--bg-white);
-            border: 1px solid var(--border-color);
-            border-radius: 20px;
-            padding: 50px;
-            display: grid;
-            grid-template-columns: 280px 1fr;
-            gap: 40px;
-            align-items: center;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
-        }
-
-        .catalog-img {
-            width: 100%;
-            border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-            object-fit: cover;
-            border: 1px solid var(--border-color);
-        }
-
-        .catalog-info h3 {
-            font-size: 1.6rem;
-            font-weight: 800;
-            color: var(--primary);
-            margin-bottom: 12px;
-        }
-
-        .catalog-info p {
-            color: var(--text-sub);
-            font-size: 1rem;
-            margin-bottom: 25px;
-        }
-
-        .catalog-btn-wrap {
-            display: flex;
-            gap: 15px;
-        }
-
-        .catalog-btn {
-            padding: 12px 24px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 700;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            transition: 0.3s;
-            font-size: 0.95rem;
-        }
-
-        .catalog-btn.download {
-            background: var(--accent);
-            color: #fff;
-        }
-
-        .catalog-btn.download:hover {
-            background: #026aa2;
-        }
-
-        .catalog-btn.view {
-            background: var(--primary);
-            color: #fff;
-        }
-
-        .catalog-btn.view:hover {
-            background: #1e293b;
-        }
-
         /* 견적 문의 섹션 */
         .quote-container {
             max-width: 900px;
@@ -799,8 +727,6 @@
             .portfolio-badge { min-width: 100px; }
             .contact-content { grid-template-columns: 1fr; }
             .about-grid { grid-template-columns: 1fr; }
-            .catalog-box { grid-template-columns: 1fr; text-align: center; }
-            .catalog-btn-wrap { justify-content: center; }
         }
         @media(max-width: 768px) {
             .product-grid { grid-template-columns: 1fr; }
@@ -811,7 +737,6 @@
             section { padding: 80px 5%; }
             .quote-form { grid-template-columns: 1fr; }
             .quote-container { padding: 30px 20px; }
-            .catalog-box { padding: 30px 20px; }
         }
     </style>
 </head>
@@ -820,10 +745,10 @@
     <!-- 네비게이션 -->
     <header>
         <a href="#" class="logo-box">
-            <img src="logo.png" class="logo-img" alt="장안스틸 로고">
+            <img src="logo.png" class="logo-img" alt="SK Steel 로고">
             <div class="logo-text-wrap">
-                <div class="logo">(주)장안<span>스틸</span></div>
-                <div class="logo-subtext">JANGAN STEEL</div>
+                <div class="logo">SK <span>Steel</span></div>
+                <div class="logo-subtext">SK STEEL</div>
             </div>
         </a>
         <div class="nav-right">
@@ -832,10 +757,8 @@
                     <li><a href="#about" data-key="nav_about">회사소개</a></li>
                     <li><a href="#competitiveness" data-key="nav_comp">핵심경쟁력</a></li>
                     <li><a href="#products" data-key="nav_products">제품적용분야</a></li>
-                    <li><a href="#catalog" data-key="nav_catalog">카탈로그</a></li>
                     <li><a href="#quote" data-key="nav_quote">견적문의</a></li>
                     <li><a href="#contact" data-key="nav_contact">오시는길</a></li>
-                    <li><a href="#team" data-key="nav_team">장안스틸 사람들</a></li>
                 </ul>
             </nav>
             <div class="lang-switch">
@@ -866,7 +789,7 @@
         <div class="about-grid">
             <div class="about-text" data-aos="fade-right">
                 <span style="color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 10px;" data-key="about_sub">Reliability & Innovation</span>
-                <h3 data-key="about_title">장안스틸은 고객의 수익을 최우선으로 생각합니다</h3>
+                <h3 data-key="about_title">SK Steel은 고객의 수익을 최우선으로 생각합니다</h3>
                 <p data-key="about_desc">급변하는 철강 시황 속에서 메이저 4사와의 견고한 직거래 네트워크를 통해 유통 거품을 걷어냈습니다. 단순한 자재 납품을 넘어 귀사의 생산 공정과 단가 구조를 깊이 이해하는 전략적 파트너가 되겠습니다.</p>
                 <div class="about-features">
                     <div class="feature-item">
@@ -897,7 +820,7 @@
     <section id="competitiveness" style="background: #f1f5f9;">
         <div class="section-header" data-aos="fade-up">
             <span data-key="comp_sub">Our Competitiveness</span>
-            <h2 data-key="comp_title">장안스틸의 핵심 경쟁력</h2>
+            <h2 data-key="comp_title">SK Steel의 핵심 경쟁력</h2>
         </div>
 
         <div class="comp-container">
@@ -1086,29 +1009,6 @@
         </div>
     </section>
 
-    <!-- 회사 카탈로그 다운로드 섹션 -->
-    <section id="catalog" style="background: #f1f5f9;">
-        <div class="section-header" data-aos="fade-up">
-            <span data-key="catalog_sub">Company Catalog</span>
-            <h2 data-key="catalog_title">회사 카탈로그 다운로드</h2>
-        </div>
-        <div class="catalog-box" data-aos="fade-up">
-            <img src="catalog-cover.jpg" alt="장안스틸 카탈로그 표지" class="catalog-img">
-            <div class="catalog-info">
-                <h3 data-key="catalog_box_title">(주)장안스틸 통합 제품 카탈로그</h3>
-                <p data-key="catalog_box_desc">GI, EGI, GL, GIX, 칼라강판 등 주요 제품 라인업과 가공 인프라 사양이 상세히 수록된 공식 카탈로그를 확인해 보세요.</p>
-                <div class="catalog-btn-wrap">
-                    <a href="jangansteel_catalog.pdf" download class="catalog-btn download">
-                        <i class="fa-solid fa-download"></i> <span data-key="catalog_btn_download">PDF 다운로드</span>
-                    </a>
-                    <a href="jangansteel_catalog.pdf" target="_blank" rel="noopener noreferrer" class="catalog-btn view">
-                        <i class="fa-solid fa-book-open"></i> <span data-key="catalog_btn_view">웹에서 보기</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- 견적 문의 섹션 -->
     <section id="quote" style="background: #f8fafc;">
         <div class="section-header" data-aos="fade-up">
@@ -1116,8 +1016,8 @@
             <h2 data-key="quote_title">견적 문의</h2>
         </div>
         <div class="quote-container" data-aos="fade-up">
-            <form id="quoteForm" action="https://formsubmit.co/ajax/jangansteel@naver.com" method="POST" class="quote-form">
-                <input type="hidden" name="_subject" value="장안스틸 웹사이트 견적 문의">
+            <form id="quoteForm" action="https://formsubmit.co/ajax/goodsklee@hanmail.net" method="POST" class="quote-form">
+                <input type="hidden" name="_subject" value="SK Steel 웹사이트 견적 문의">
                 <input type="hidden" name="_captcha" value="false">
                 <input type="hidden" name="_replyto"> 
 
@@ -1171,13 +1071,14 @@
         </div>
         <div class="contact-content" data-aos="fade-up">
             <div class="contact-info">
-                <h3>(주)장안스틸 (JANGAN STEEL)</h3>
+                <h3>SK Steel</h3>
                 <p style="color: var(--text-sub);" data-key="contact_desc">귀사의 가장 단단한 철강 파트너가 되어 드리겠습니다.</p>
                 <ul>
+                    <li><i class="fa-solid fa-user"></i> <span data-key="contact_ceo">대표이사 : 이순기</span></li>
                     <li><i class="fa-solid fa-location-dot"></i> <span data-key="contact_addr">부산광역시 남구 수영로 312, 21센츄리시티 2020호</span></li>
-                    <li><i class="fa-solid fa-phone"></i> 051-714-0044</li>
+                    <li><i class="fa-solid fa-phone"></i> 010-3876-3752</li>
                     <li><i class="fa-solid fa-fax"></i> 051-714-0046</li>
-                    <li><i class="fa-solid fa-envelope"></i> jangansteel@naver.com</li>
+                    <li><i class="fa-solid fa-envelope"></i> goodsklee@hanmail.net</li>
                 </ul>
             </div>
             <div class="map-box">
@@ -1187,16 +1088,8 @@
     </section>
 
     <!-- 푸터 -->
-    <section id="team" aria-labelledby="team-title" style="scroll-margin-top: 100px; background: #f8fafc;">
-        <div class="section-header"><h2 id="team-title" data-key="team_title">장안스틸 사람들</h2></div>
-        <figure data-team-slide style="width: 100%; max-width: 860px; margin: 0 auto;">
-            <img src="team-blood-donation.png" alt="헌혈에 참여한 장안스틸 직원 단체사진" width="1394" height="1001" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 16px;">
-            <figcaption style="margin-top: 16px; text-align: center; color: var(--text-sub);" data-key="team_caption">장안스틸 직원들이 함께 헌혈에 참여했습니다.</figcaption>
-        </figure>
-    </section>
-
     <footer>
-        <p data-key="footer_copy" id="erp-entry" style="user-select:none;-webkit-user-select:none;touch-action:manipulation">&copy; 2026 JANGAN STEEL. All Rights Reserved.</p>
+        <p data-key="footer_copy">&copy; 2026 SK STEEL. All Rights Reserved.</p>
     </footer>
 
     <!-- 스크립트 -->
@@ -1237,26 +1130,23 @@
 
         const translations = {
             ko: {
-                team_title: "장안스틸 사람들", team_caption: "장안스틸 직원들이 함께 헌혈에 참여했습니다.",
                 nav_about: "회사소개",
                 nav_comp: "핵심경쟁력",
                 nav_products: "제품적용분야",
-                nav_catalog: "카탈로그",
                 nav_quote: "견적문의",
                 nav_contact: "오시는길",
-                nav_team: "장안스틸 사람들",
                 hero_tag: "STEEL SOLUTION LEADER",
                 hero_title: "최고의 철강 솔루션으로<br><span>가치를 창조합니다</span>",
                 hero_desc: "메이저 4사 직거래 네트워크와 100% 국산 정품 보증을 통해 귀사의 성장을 뒷받침하는 가장 단단한 파트너가 되어 드립니다.",
                 about_sub: "Reliability & Innovation",
-                about_title: "장안스틸은 고객의 수익을 최우선으로 생각합니다",
+                about_title: "SK Steel은 고객의 수익을 최우선으로 생각합니다",
                 about_desc: "급변하는 철강 시황 속에서 메이저 4사와의 견고한 직거래 네트워크를 통해 유통 거품을 걷어냈습니다. 단순한 자재 납품을 넘어 귀사의 생산 공정과 단가 구조를 깊이 이해하는 전략적 파트너가 되겠습니다.",
                 about_feat1: "100% 국산 정품 보증 및 밀시트(MTC) 발급",
                 about_feat2: "관급공사 및 SOC 현장 검수 기준 완벽 충족",
                 partner_sub: "Strategic Partners",
                 partner_title: "주요 메이저 파트너사 협력 체계",
                 comp_sub: "Our Competitiveness",
-                comp_title: "장안스틸의 핵심 경쟁력",
+                comp_title: "SK Steel의 핵심 경쟁력",
                 
                 comp1_title: "압도적인 단가 경쟁력",
                 comp1_desc: "메이저 4사와의 직거래를 통한 다이렉트 소싱으로 유통 거품을 제거하여 최고의 가격 경쟁력을 제공합니다.",
@@ -1299,13 +1189,6 @@
                 prod5_title: "05. 칼라 및 프린트 강판",
                 prod5_desc: "다양한 색상과 고품격 패턴 디자인을 입혀 건축 외장재 및 인테리어에 최적화된 프리미엄 도장 강판",
 
-                catalog_sub: "Company Catalog",
-                catalog_title: "회사 카탈로그 다운로드",
-                catalog_box_title: "(주)장안스틸 통합 제품 카탈로그",
-                catalog_box_desc: "GI, EGI, GL, GIX, 칼라강판 등 주요 제품 라인업과 가공 인프라 사양이 상세히 수록된 공식 카탈로그를 확인해 보세요.",
-                catalog_btn_download: "PDF 다운로드",
-                catalog_btn_view: "웹에서 보기",
-
                 tag_homeapp: "가전",
                 tag_auto: "자동차",
                 tag_duct: "덕트",
@@ -1338,23 +1221,21 @@
                 contact_sub: "Location & Contact",
                 contact_title: "오시는 길",
                 contact_desc: "귀사의 가장 단단한 철강 파트너가 되어 드리겠습니다.",
+                contact_ceo: "대표이사 : 이순기",
                 contact_addr: "부산광역시 남구 수영로 312, 21센츄리시티 2020호",
-                footer_copy: "&copy; 2026 JANGAN STEEL. All Rights Reserved."
+                footer_copy: "&copy; 2026 SK STEEL. All Rights Reserved."
             },
             en: {
-                team_title: "Our People", team_caption: "The JangAn Steel team took part in a blood donation drive.",
                 nav_about: "About Us",
                 nav_comp: "Competitiveness",
                 nav_products: "Products",
-                nav_catalog: "Catalog",
                 nav_quote: "Get a Quote",
                 nav_contact: "Contact",
-                nav_team: "Our People",
                 hero_tag: "STEEL SOLUTION LEADER",
                 hero_title: "Creating Value with<br><span>The Best Steel Solutions</span>",
                 hero_desc: "We support your growth as the strongest partner through direct major mill networks and 100% domestic product certification.",
                 about_sub: "Reliability & Innovation",
-                about_title: "JANGAN STEEL puts customer profit first",
+                about_title: "SK STEEL puts customer profit first",
                 about_desc: "Amid rapid market shifts, we eliminated distribution margins via direct networks with 4 major mills. Beyond material supply, we act as a strategic partner deeply understanding your production and cost structures.",
                 about_feat1: "100% Domestic Authentic Guarantee & MTC Issuance",
                 about_feat2: "Fully Compliant with Public Works & SOC Inspection Standards",
@@ -1404,13 +1285,6 @@
                 prod5_title: "05. Color & Print Coated Steel",
                 prod5_desc: "Premium coated steel optimized for architectural exteriors and interiors with various colors and high-end patterns.",
 
-                catalog_sub: "Company Catalog",
-                catalog_title: "Download Catalog",
-                catalog_box_title: "Jangan Steel Integrated Product Catalog",
-                catalog_box_desc: "Check out our official catalog containing detailed specifications of product lineups such as GI, EGI, GL, GIX, and color-coated steel.",
-                catalog_btn_download: "Download PDF",
-                catalog_btn_view: "View Online",
-
                 tag_homeapp: "Home Appliances",
                 tag_auto: "Automotive",
                 tag_duct: "Duct",
@@ -1443,8 +1317,9 @@
                 contact_sub: "Location & Contact",
                 contact_title: "Location & Contact",
                 contact_desc: "We will be your strongest and most reliable steel partner.",
+                contact_ceo: "CEO: Lee Soon-ki",
                 contact_addr: "Room 2020, 21 Century City, 312 Suyeong-ro, Nam-gu, Busan, Korea",
-                footer_copy: "&copy; 2026 JANGAN STEEL. All Rights Reserved."
+                footer_copy: "&copy; 2026 SK STEEL. All Rights Reserved."
             }
         };
 
@@ -1467,40 +1342,6 @@
             currentSlide = (currentSlide + 1) % slides.length;
             slides[currentSlide].classList.add('active');
         }, 4000);
-    </script>
-<script>
-        // 연속 클릭 간격이 1.5초를 넘으면 처음부터 다시 셉니다.
-        (() => {
-            const entry = document.getElementById('erp-entry');
-            let count = 0;
-            let lastClick = 0;
-            entry.addEventListener('click', () => {
-                const now = performance.now();
-                count = now - lastClick <= 1500 ? count + 1 : 1;
-                lastClick = now;
-                if (count === 5) {
-                    count = 0;
-                    window.location.assign('https://jangansteel-erp.jhjj0514.workers.dev/');
-                }
-            });
-        })();
-    </script>
-    <script>
-        (() => {
-            const slides = [...document.querySelectorAll('#team [data-team-slide]')];
-            if (slides.length < 2) return;
-            const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
-            let current = 0;
-            const show = () => slides.forEach((slide, index) => {
-                slide.hidden = index !== current;
-            });
-            show();
-            window.setInterval(() => {
-                if (document.hidden || motion.matches) return;
-                current = (current + 1) % slides.length;
-                show();
-            }, 5000);
-        })();
     </script>
 </body>
 </html>
