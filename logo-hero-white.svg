@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2170" height="725" viewBox="0 0 2170 725">
+<defs><filter id="white" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/></filter><clipPath id="words"><rect x="380" y="350" width="510" height="160"/><rect x="970" y="300" width="1200" height="210"/></clipPath></defs>
+<image href="logo.png?v=sk-wide-20261216" width="2170" height="725"/>
+<image href="logo.png?v=sk-wide-20261216" width="2170" height="725" filter="url(#white)" clip-path="url(#words)"/>
+</svg>
